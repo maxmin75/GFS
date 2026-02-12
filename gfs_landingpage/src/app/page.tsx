@@ -43,7 +43,8 @@ export default function Home() {
       <MultiStepForm />
 
       <footer className="bg-slate-900 py-10 text-center text-xs text-slate-300">
-        Solaria © 2026. Energia pulita per la tua casa.
+        GFS Solutions S.r.l. ©2026 - Sede Legale: via San Prosdocimo 29, 35030
+        Cervarese Santa Croce (PD) - IT 050385302 - R.E.A. PD-438196
       </footer>
     </div>
   );
